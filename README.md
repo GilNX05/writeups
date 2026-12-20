@@ -1,21 +1,29 @@
-﻿# 🐳 Writeups de DockerLabs
+# 🐳 Writeups de DockerLabs
 
-Mis resoluciones de máquinas de [DockerLabs](https://dockerlabs.es), documentando el proceso, no solo la solución.
+Aquí documento mis resoluciones de máquinas de [DockerLabs](https://dockerlabs.es): qué hice en cada fase, qué no funcionó y qué aprendí en el camino.
 
-## Máquinas resueltas
+---
 
-### Muy fácil
-| Máquina | Técnicas |
-|---|---|
+## Máquinas
 
-### Fácil
-| Máquina | Técnicas |
-|---|---|
+| Dificultad | Máquina | Técnicas principales |
+|---|---|---|
+| Muy fácil | *(en progreso)* | |
+| Fácil | *(en progreso)* | |
+| Medio | [Database](DockerLabs/Medio/Database/) | SQLi, fuerza bruta SSH, KeePass, sudo, SUID |
+| Difícil | *(en progreso)* | |
 
-### Medio
-| Máquina | Técnicas |
-|---|---|
+---
 
-### Difícil
-| Máquina | Técnicas |
-|---|---|
+## Estructura
+
+```
+DockerLabs/
+├── Muy-Facil/
+├── Facil/
+├── Medio/
+│   └── Database/
+└── Dificil/
+```
+
+Cada máquina tiene su carpeta con un `README.md` y una carpeta `img/` con las capturas. Las plantillas están en [`templates/`](templates/).

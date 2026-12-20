@@ -1,20 +1,31 @@
-﻿# Writeups de DockerLabs
+<div align="center">
 
-Aqui documento mis resoluciones de maquinas de [DockerLabs](https://dockerlabs.es): que hice en cada fase, que no funciono y que aprendi en el camino.
+<img src="profile.svg" alt="G1lnxs animated cyber profile" width="100%">
 
----
+### Gilbert • G1lnxs
+**República Dominicana | Cybersecurity • Ethical Hacking • Linux**
 
-## Maquinas
-
-| Dificultad | Maquina | Tecnicas principales |
-|---|---|---|
-| Muy facil | *(en progreso)* | |
-| Facil | *(en progreso)* | |
-| Medio | [Database](DockerLabs/Medio/Database/Database.md) | SQLi, fuerza bruta SSH, KeePass, sudo, SUID |
-| Dificil | *(en progreso)* | |
+</div>
 
 ---
 
-## Estructura
+> “Code. Learn. Build. Secure.”
 
-Cada maquina tiene su carpeta con un writeup en Markdown y una carpeta `img/` con las capturas. Las plantillas estan en [`templates/`](templates/).
+### `whoami`
+- **Nombre:** Gilbert
+- **Alias:** G1lnxs
+- **País:** República Dominicana
+- **Intereses:** Ciberseguridad, ethical hacking y pentesting en entornos autorizados
+- **Toolchain:** Kali Linux, Burp Suite, Metasploit, Git
+
+### `stack`
+- **Languages:** JavaScript, Python, Java, PHP
+- **Frontend:** HTML, CSS, React
+- **Backend:** Node.js, Python 3, PHP
+- **Infra:** Linux, Docker, Git, VPS
+
+<div align="center">
+
+`KALI | HACK | SECURE`
+
+</div>

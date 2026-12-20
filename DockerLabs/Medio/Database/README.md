@@ -262,5 +262,23 @@ Al ejecutarlo, obtenemos la sesión como `root`:
 
 **Etiquetas:** `medio` `sqli` `smb` `ssh` `filtración de credenciales` `sudo` `java` `keepass` `php` `env`
 
-Esta publicación tiene licencia CC BY 4.0 del autor.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Estructura Utilizada fue inspirada en el post de [elcybercurioso] (https://elcybercurioso.github.io
 

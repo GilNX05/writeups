@@ -1,25 +1,27 @@
-<div align="center">
+﻿# G1lnxs | Cybersecurity Profile
 
-<img src="assets/g1lnxs-particle-transformation.gif" alt="G1lnxs particle transformation: wolf to Kali Linux symbol to RED TEAM" width="100%">
-
-</div>
+<p align="center">
+  <img src="assets/g1lnxs-particle-transformation.gif" alt="G1lnxs animated blue particle profile" width="100%" />
+</p>
 
 > **Do not settle for being like everyone else.**
 
-### `whoami`
-- **Alias:** G1lnxs
-- **Role:** Professional hacker passionate about cybersecurity
-- **Team:** Purple Team
-- **Focus:** Red Team
+**G1lnxs** â€” Professional hacker & cybersecurity enthusiast  
+**Purple Team | Red Team focus**
 
-### `languages`
+### Languages
 - C
 - Python
 - Bash Scripting
 
-### `toolkit`
-- **Recon:** Nmap, ffuf
+### Toolkit
+- **Linux / Shell:** Kali Linux, Bash, SSH, tmux, grep, awk, sed, find
+- **Recon & Enumeration:** Nmap, ffuf, Gobuster
 - **Web Security:** Caido, Burp Suite, sqlmap
 - **SMB / Network:** smbclient, smbmap, NXC
-- **Shell / Sessions:** Penelope
+- **Sessions & Operations:** Penelope, Netcat, tcpdump, Wireshark
+- **Workflow / Infrastructure:** Git, Docker, curl
+
+*Use tools only on systems you own or have explicit permission to test. The animated terminal uses placeholder lab targets.*
+
 

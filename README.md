@@ -18,7 +18,8 @@
 - Bash Scripting
 
 ### `toolkit`
-- **Recon:** ffuf, Nmap
-- **Web testing:** Caido, Burp Suite
-- **Network / Shell:** NXC, Penelope
+- **Recon:** Nmap, ffuf
+- **Web Security:** Caido, Burp Suite, sqlmap
+- **SMB / Network:** smbclient, smbmap, NXC
+- **Shell / Sessions:** Penelope
 

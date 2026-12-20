@@ -1,31 +1,26 @@
 <div align="center">
 
-<img src="profile.svg" alt="G1lnxs animated cyber profile" width="100%">
-
-### Gilbert • G1lnxs
-**República Dominicana | Cybersecurity • Ethical Hacking • Linux**
+<img src="profile.svg" alt="G1lnxs animated blue cybersecurity profile" width="100%">
 
 </div>
 
----
-
-> “Code. Learn. Build. Secure.”
+> **"Do not settle for being like everyone else."**
 
 ### `whoami`
-- **Nombre:** Gilbert
 - **Alias:** G1lnxs
-- **País:** República Dominicana
-- **Intereses:** Ciberseguridad, ethical hacking y pentesting en entornos autorizados
-- **Toolchain:** Kali Linux, Burp Suite, Metasploit, Git
+- **Role:** Professional cybersecurity enthusiast
+- **Team:** Purple Team, with a strong Red Team focus
+- **Mindset:** Curious, adversarial, and defensive
 
-### `stack`
-- **Languages:** JavaScript, Python, Java, PHP
-- **Frontend:** HTML, CSS, React
-- **Backend:** Node.js, Python 3, PHP
-- **Infra:** Linux, Docker, Git, VPS
+### `languages`
+- C
+- Python
+- Bash Scripting
 
-<div align="center">
+### `toolkit`
+- ffuf
+- Caido / Burp Suite
+- Nmap
+- NXC
+- Penelope
 
-`KALI | HACK | SECURE`
-
-</div>

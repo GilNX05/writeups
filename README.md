@@ -1,29 +1,20 @@
-﻿# ­ƒÉ│ Writeups de DockerLabs
+﻿# Writeups de DockerLabs
 
-Aqu├¡ documento mis resoluciones de m├íquinas de [DockerLabs](https://dockerlabs.es): qu├® hice en cada fase, qu├® no funcion├│ y qu├® aprend├¡ en el camino.
+Aqui documento mis resoluciones de maquinas de [DockerLabs](https://dockerlabs.es): que hice en cada fase, que no funciono y que aprendi en el camino.
 
 ---
 
-## M├íquinas
+## Maquinas
 
-| Dificultad | M├íquina | T├®cnicas principales |
+| Dificultad | Maquina | Tecnicas principales |
 |---|---|---|
-| Muy f├ícil | *(en progreso)* | |
-| F├ícil | *(en progreso)* | |
-| Medio | [Database](DockerLabs/Medio/Database/) | SQLi, fuerza bruta SSH, KeePass, sudo, SUID |
-| Dif├¡cil | *(en progreso)* | |
+| Muy facil | *(en progreso)* | |
+| Facil | *(en progreso)* | |
+| Medio | [Database](DockerLabs/Medio/Database/Database.md) | SQLi, fuerza bruta SSH, KeePass, sudo, SUID |
+| Dificil | *(en progreso)* | |
 
 ---
 
 ## Estructura
 
-```
-DockerLabs/
-Ôö£ÔöÇÔöÇ Muy-Facil/
-Ôö£ÔöÇÔöÇ Facil/
-Ôö£ÔöÇÔöÇ Medio/
-Ôöé   ÔööÔöÇÔöÇ Database/
-ÔööÔöÇÔöÇ Dificil/
-```
-
-Cada m├íquina tiene su carpeta con un `README.md` y una carpeta `img/` con las capturas. Las plantillas est├ín en [`templates/`](templates/).
+Cada maquina tiene su carpeta con un writeup en Markdown y una carpeta `img/` con las capturas. Las plantillas estan en [`templates/`](templates/).

@@ -1,17 +1,17 @@
-# 🐳 Writeups de DockerLabs
+﻿# ­ƒÉ│ Writeups de DockerLabs
 
-Aquí documento mis resoluciones de máquinas de [DockerLabs](https://dockerlabs.es): qué hice en cada fase, qué no funcionó y qué aprendí en el camino.
+Aqu├¡ documento mis resoluciones de m├íquinas de [DockerLabs](https://dockerlabs.es): qu├® hice en cada fase, qu├® no funcion├│ y qu├® aprend├¡ en el camino.
 
 ---
 
-## Máquinas
+## M├íquinas
 
-| Dificultad | Máquina | Técnicas principales |
+| Dificultad | M├íquina | T├®cnicas principales |
 |---|---|---|
-| Muy fácil | *(en progreso)* | |
-| Fácil | *(en progreso)* | |
+| Muy f├ícil | *(en progreso)* | |
+| F├ícil | *(en progreso)* | |
 | Medio | [Database](DockerLabs/Medio/Database/) | SQLi, fuerza bruta SSH, KeePass, sudo, SUID |
-| Difícil | *(en progreso)* | |
+| Dif├¡cil | *(en progreso)* | |
 
 ---
 
@@ -19,11 +19,11 @@ Aquí documento mis resoluciones de máquinas de [DockerLabs](https://dockerlabs
 
 ```
 DockerLabs/
-├── Muy-Facil/
-├── Facil/
-├── Medio/
-│   └── Database/
-└── Dificil/
+Ôö£ÔöÇÔöÇ Muy-Facil/
+Ôö£ÔöÇÔöÇ Facil/
+Ôö£ÔöÇÔöÇ Medio/
+Ôöé   ÔööÔöÇÔöÇ Database/
+ÔööÔöÇÔöÇ Dificil/
 ```
 
-Cada máquina tiene su carpeta con un `README.md` y una carpeta `img/` con las capturas. Las plantillas están en [`templates/`](templates/).
+Cada m├íquina tiene su carpeta con un `README.md` y una carpeta `img/` con las capturas. Las plantillas est├ín en [`templates/`](templates/).
